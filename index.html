@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Personal Finance Tracker</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 640px;
+      margin: 4rem auto;
+      padding: 0 1.5rem;
+      line-height: 1.6;
+      color: #1a1a1a;
+    }
+    h1 { font-size: 1.6rem; margin-bottom: 0.25rem; }
+    .subtitle { color: #666; margin-top: 0; margin-bottom: 2rem; }
+    h2 { font-size: 1.1rem; margin-top: 2rem; }
+    ul { padding-left: 1.2rem; }
+    footer { margin-top: 3rem; color: #888; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <h1>Personal Finance Tracker</h1>
+  <p class="subtitle">A single-user personal finance application</p>
+
+  <p>
+    This is a personal-use application built and operated by a single individual
+    to track and categorize their own spending across linked bank and credit card
+    accounts. It is not a commercial product, is not offered as a service to other
+    users, and has no public sign-up.
+  </p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Connects to the owner's own checking and credit card accounts via Plaid</li>
+    <li>Categorizes transactions into personal budget categories</li>
+    <li>Compares spending against self-set budget thresholds and sends the owner
+        a private notification when a threshold is approached</li>
+  </ul>
+
+  <h2>How it runs</h2>
+  <p>
+    The application runs locally on the owner's own machine. All transaction data
+    and configuration stay on that machine; nothing is hosted publicly or shared
+    with any third party beyond the financial data aggregator (Plaid) used to
+    retrieve the owner's own account data.
+  </p>
+
+  <footer>
+    This page exists to describe the application for account-linking review
+    purposes. No source code or transaction data is published here.
+  </footer>
+</body>
+</html>
